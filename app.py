@@ -1,4 +1,5 @@
 # app.py
+import utils.session
 import os
 import uuid
 import asyncio
